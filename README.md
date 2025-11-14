@@ -1,8 +1,8 @@
-# GPT-2 Shakespeare Demo
+# GPT-2 
 
 This project is a from-scratch implementation of a 124M parameter GPT-2 model, trained on the complete works of Shakespeare.
 
-## 🚀 Live Demo
+##  Live Demo
 
 The trained model is deployed as a Gradio app on Hugging Face Spaces.
 
